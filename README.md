@@ -5,8 +5,8 @@ Smart Campus Event Management & Attendance Tracking System (e-Hadir), Function-O
 ## Contents
 | File | What it is |
 |---|---|
-| `SWDD_e-Hadir_Group1.docx` | Editable SDD (main document) |
-| `SWDD_e-Hadir_Group1.pdf` | PDF export of the SDD |
+| `SDD.md` | Live SDD (Chapter 9 sections, edited by everyone) |
+| `archive/` | Submitted report draft (.docx and .pdf), kept unchanged |
 | `diagrams/` | Visual Paradigm models (.vpp) and exported figures |
 
 ## Team
@@ -16,6 +16,6 @@ Smart Campus Event Management & Attendance Tracking System (e-Hadir), Function-O
 
 ## How we work
 1. `git pull origin main` before you start.
-2. Work on your own branch: `git checkout -b yourname-section`.
-3. Only one person edits the .docx at a time (Git cannot merge Word files).
-4. Push your branch and open a Pull Request; a teammate reviews and merges.
+2. Work on your own branch: `git checkout -b yourname-module` (e.g. `irfan-pdl`).
+3. Edit `SDD.md` only, in your own section, so merges don't clash. Don't edit files in `archive/`.
+4. Push your branch and open a Pull Request; a teammate reviews (one SQA comment) and merges.
