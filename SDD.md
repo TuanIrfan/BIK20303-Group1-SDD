@@ -7,7 +7,6 @@
 |---|---|
 | Khishen Rao Subramaniam | AI240024 |
 | Tuan Mohamad Irfan bin Tuan Mohamad Rahim | AI240052 |
-| Shafiu Abdul-Alim Muhammad | AI230216 |
 
 ---
 
