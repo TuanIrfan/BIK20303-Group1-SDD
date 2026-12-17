@@ -1,7 +1,7 @@
 # Smart Campus Event Management & Attendance Tracking System (e-Hadir)
 ## Software Design Document (SDD): BIK20303 / BIE20203 Group 1 (Function-Oriented Design)
 
-**Status:** working copy of the submitted SDD (v1.0, 14 Dec 2026). The submitted .docx/.pdf are kept unchanged in [`../archive/`](../archive/). Diagrams are in [`../diagrams/`](../diagrams/) and the Visual Paradigm models in [`../diagrams/projectfiles/`](../diagrams/projectfiles/).
+**Status:** working copy of the submitted SDD (v1.0, 14 Dec 2026). The submitted .docx/.pdf are kept unchanged in [`../../archive/`](../../archive/). Diagrams are in [`../../diagrams/`](../../diagrams/) and the Visual Paradigm models in [`../../projectfiles/`](../../projectfiles/).
 
 | Member | Matric No. |
 |---|---|
@@ -178,7 +178,7 @@
 >
 > Figure 1 shows the layers and the main «uses» dependencies between subsystems. Table 3 lists each subsystem.
 >
-> ![Fig 01 Package diagram](../diagrams/Fig%2001%20Package%20diagram.png)
+> ![Fig 01 Package diagram](../../diagrams/Fig%2001%20Package%20diagram.png)
 >
 > **Figure 1: Package diagram: layers and subsystems**
 >
@@ -204,7 +204,7 @@
 
 ### **3.2.1 Context DFD (level 0)**
 
-> ![Fig 02 Context DFD](../diagrams/Fig%2002%20Context%20DFD.png)
+> ![Fig 02 Context DFD](../../diagrams/Fig%2002%20Context%20DFD.png)
 >
 > **Figure 2: Context DFD of e-Hadir**
 
@@ -212,19 +212,19 @@
 
 > Process numbers 1.0–9.0 match subsystems SS1–SS9. Processes that belong to another part are repeated only for context. The four diagrams are on the landscape pages that follow.
 
-![Fig 3 Level-1 DFD part 1 Access, Event and Registration](../diagrams/Fig%203%20Level-1%20DFD%20part%201%20Access%2C%20Event%20and%20Registration.png)
+![Fig 3 Level-1 DFD part 1 Access, Event and Registration](../../diagrams/Fig%203%20Level-1%20DFD%20part%201%20Access%2C%20Event%20and%20Registration.png)
 
 **Figure 3: Level-1 DFD, part 1: Access, Event and Registration (processes 1.0–3.0)**
 
-![Fig 4 Level-1 DFD part 2 Attendance and Merit](../diagrams/Fig%204%20Level-1%20DFD%20part%202%20Attendance%20and%20Merit.png)
+![Fig 4 Level-1 DFD part 2 Attendance and Merit](../../diagrams/Fig%204%20Level-1%20DFD%20part%202%20Attendance%20and%20Merit.png)
 
 **Figure 4: Level-1 DFD, part 2: Attendance and Merit (processes 4.0–5.0) \[U1\]**
 
-![Fig 5 Level-1 DFD part 3 Certificate and Verification](../diagrams/Fig%205%20Level-1%20DFD%20part%203%20Certificate%20and%20Verification.png)
+![Fig 5 Level-1 DFD part 3 Certificate and Verification](../../diagrams/Fig%205%20Level-1%20DFD%20part%203%20Certificate%20and%20Verification.png)
 
 **Figure 5: Level-1 DFD, part 3: Event closing, Certificate and Verification (processes 2.0, 6.0) \[U2\]**
 
-![Fig 6 Level-1 DFD part 4 Feedback, Budget and Reporting](../diagrams/Fig%206%20Level-1%20DFD%20part%204%20Feedback%2C%20Budget%20and%20Reporting.png)
+![Fig 6 Level-1 DFD part 4 Feedback, Budget and Reporting](../../diagrams/Fig%206%20Level-1%20DFD%20part%204%20Feedback%2C%20Budget%20and%20Reporting.png)
 
 **Figure 6: Level-1 DFD, part 4: Feedback, Budget and Reporting (processes 7.0–9.0)**
 
@@ -232,11 +232,11 @@
 
 > The structure chart shows which functions each subsystem contains (the 30 functions are described in Table 4). Calls between functions are given in the PDL in Section 5.
 >
-> ![Fig 7 Structure chart part 1](../diagrams/Fig%207%20Structure%20chart%20part%201.png)
+> ![Fig 7 Structure chart part 1](../../diagrams/Fig%207%20Structure%20chart%20part%201.png)
 >
 > **Figure 7: Structure chart, part 1: SS1–SS4**
 >
-> ![Fig 8 Structure chart part 2](../diagrams/Fig%208%20Structure%20chart%20part%202.jpg)
+> ![Fig 8 Structure chart part 2](../../diagrams/Fig%208%20Structure%20chart%20part%202.jpg)
 >
 > **Figure 8: Structure chart, part 2: SS5–SS9**
 >
@@ -279,15 +279,15 @@
 
 > Three scenarios show how functions collaborate. SD-2 \[U1\] and SD-3 \[U2\] cover the upgrades.
 >
-> ![Fig 9 SD-1 QR check-in and merit award](../diagrams/Fig%209%20SD-1%20QR%20check-in%20and%20merit%20award.png)
+> ![Fig 9 SD-1 QR check-in and merit award](../../diagrams/Fig%209%20SD-1%20QR%20check-in%20and%20merit%20award.png)
 >
 > **Figure 9: SD-1: QR check-in and merit award**
 >
-> ![Fig 10 SD-2 BLE auto-attendance (U1)](../diagrams/Fig%2010%20SD-2%20BLE%20auto-attendance%20%28U1%29.png)
+> ![Fig 10 SD-2 BLE auto-attendance (U1)](../../diagrams/Fig%2010%20SD-2%20BLE%20auto-attendance%20%28U1%29.png)
 >
 > **Figure 10: SD-2: BLE auto-attendance \[U1\]**
 >
-> ![Fig 11 SD-3 Certificate issuance and verification](../diagrams/Fig%2011%20SD-3%20Certificate%20issuance%20and%20verification.png)
+> ![Fig 11 SD-3 Certificate issuance and verification](../../diagrams/Fig%2011%20SD-3%20Certificate%20issuance%20and%20verification.png)
 >
 > **Figure 11: SD-3: Certificate issuance and verification \[U2\]**
 
@@ -295,15 +295,15 @@
 
 > The three objects with the most interesting life cycles are the event, the attendance record and the certificate.
 >
-> ![Fig 12 SC-1 Event lifecycle](../diagrams/Fig%2012%20SC-1%20Event%20lifecycle.png)
+> ![Fig 12 SC-1 Event lifecycle](../../diagrams/Fig%2012%20SC-1%20Event%20lifecycle.png)
 >
 > **Figure 12: SC-1: Event lifecycle**
 >
-> ![Fig 13 SC-2 Attendance record lifecycle](../diagrams/Fig%2013%20SC-2%20Attendance%20record%20lifecycle.png)
+> ![Fig 13 SC-2 Attendance record lifecycle](../../diagrams/Fig%2013%20SC-2%20Attendance%20record%20lifecycle.png)
 >
 > **Figure 13: SC-2: Attendance record lifecycle, including DWELLING \[U1\]**
 >
-> ![Fig 14 SC-3 Certificate lifecycle](../diagrams/Fig%2014%20SC-3%20Certificate%20lifecycle.png)
+> ![Fig 14 SC-3 Certificate lifecycle](../../diagrams/Fig%2014%20SC-3%20Certificate%20lifecycle.png)
 >
 > **Figure 14: SC-3: Certificate lifecycle, including verification states \[U2\]**
 
@@ -368,11 +368,11 @@
 >
 > • **STUDENT_PORTFOLIO** stores the running total of merit points for fast display; it can be recomputed from MERIT_RECORD.
 
-![Fig 15 Class diagram of persistent data](../diagrams/Fig%2015%20Class%20diagram%20of%20persistent%20data.jpg)
+![Fig 15 Class diagram of persistent data](../../diagrams/Fig%2015%20Class%20diagram%20of%20persistent%20data.jpg)
 
 **Figure 15: Class diagram of persistent data**
 
-![Fig 16 ERD](../diagrams/Fig%2016%20ERD.png)
+![Fig 16 ERD](../../diagrams/Fig%2016%20ERD.png)
 
 **Figure 16: Entity-relationship diagram, key columns shown (full columns in 4.2)**
 
@@ -602,7 +602,7 @@
 
 ## COMPONENT DESIGN
 
-The PDL (process design language / structured pseudocode) for every function, with the constants table, is in [Procedural-Design-PDL.md](Procedural-Design-PDL.md).
+The PDL (process design language / structured pseudocode) for every function, with the constants table, is in [PDL.md](../Procedural-Design/PDL.md).
 
 ## HUMAN INTERFACE DESIGN
 
@@ -627,63 +627,22 @@ The PDL (process design language / structured pseudocode) for every function, wi
 
 ## Screen Images
 
-> The screens below are screenshots of the clickable prototype (link and demo accounts in Appendix D). Each screen shows the same objects that are listed in 6.3. Amber marks U1 and U2 screens.
->
-> ![](media/image18.png)
->
-> **Figure 17: SCR-01 Login**
->
-> ![](media/image19.png)
->
-> **Figure 18: SCR-02 Event Catalogue & Details**
->
-> ![](media/image20.png)
->
-> **Figure 19: SCR-03 My Ticket (rolling QR)**
->
-> ![](media/image21.png)
->
-> **Figure 20: SCR-04 BLE Auto Check-in Status \[U1\]**
->
-> ![](media/image22.png)
->
-> **Figure 21: SCR-05 e-Portfolio & Merit Points**
->
-> ![](media/image23.png)
->
-> **Figure 22: SCR-06 Feedback Form**
->
-> ![](media/image24.png)
->
-> **Figure 23: SCR-07 My Certificates \[U2\]**
->
-> ![](media/image25.png)
->
-> **Figure 24: SCR-08 Create Event & Beacons \[U1\]**
->
-> ![](media/image26.png)
->
-> **Figure 25: SCR-09 QR Scanner**
->
-> ![](media/image27.png)
->
-> **Figure 26: SCR-10 Live Attendance Dashboard**
->
-> ![](media/image28.png)
->
-> **Figure 27: SCR-11 Budget & Claims**
->
-> ![](media/image29.png)
->
-> **Figure 28: SCR-12 Event Approval Queue**
->
-> ![](media/image30.png)
->
-> **Figure 29: SCR-13 Event Reports**
->
-> ![](media/image31.png)
->
-> **Figure 30: SCR-14 Verify Certificate \[U2\]**
+> Screenshots are not included in this working copy. The 14 screens below can be opened in the clickable prototype (link and demo accounts in Appendix D). Each screen shows the same objects that are listed in 6.3.
+
+- SCR-01 Login
+- SCR-02 Event Catalogue & Details
+- SCR-03 My Ticket (rolling QR)
+- SCR-04 BLE Auto Check-in Status [U1]
+- SCR-05 e-Portfolio & Merit Points
+- SCR-06 Feedback Form
+- SCR-07 My Certificates [U2]
+- SCR-08 Create Event & Beacons [U1]
+- SCR-09 QR Scanner
+- SCR-10 Live Attendance Dashboard
+- SCR-11 Budget & Claims
+- SCR-12 Event Approval Queue
+- SCR-13 Event Reports
+- SCR-14 Verify Certificate [U2]
 
 ## Screen Objects and Actions
 
@@ -1004,7 +963,7 @@ The PDL (process design language / structured pseudocode) for every function, wi
 ## Chapter 9: Software Design Documentation (to be written)
 
 ### 9.1 Process Design Language (PDL)
-See [Procedural-Design-PDL.md](Procedural-Design-PDL.md).
+See [PDL.md](../Procedural-Design/PDL.md).
 
 ### 9.2 Design Document Structure (Multi-View Architecture)
 Logical view, process view, development view, physical view and scenarios (+1): _to be written._

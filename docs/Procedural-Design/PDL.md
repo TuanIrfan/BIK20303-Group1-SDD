@@ -1,6 +1,6 @@
 # Procedural Design: PDL (Process Design Language)
 
-PDL is structured pseudocode: it describes *how* each function works in plain, capitalised keywords before any code is written. Here it specifies every function of the structure chart ([Fig 7](../diagrams/Fig%207%20Structure%20chart%20part%201.png), [Fig 8](../diagrams/Fig%208%20Structure%20chart%20part%202.jpg)). Taken from section 5.0 of the submitted SDD.
+PDL is structured pseudocode: it describes *how* each function works in plain, capitalised keywords before any code is written. Here it specifies every function of the structure chart ([Fig 7](../../diagrams/Fig%207%20Structure%20chart%20part%201.png), [Fig 8](../../diagrams/Fig%208%20Structure%20chart%20part%202.jpg)). Taken from section 5.0 of the submitted SDD.
 
 > Each function of the structure chart is specified in Program Design Language (PDL). Words in CAPITALS are keywords. A line starting with // is a comment. Reading a store is written READ, changing it is INSERT / UPDATE. Constants in Table 9 are fixed system settings.
 
