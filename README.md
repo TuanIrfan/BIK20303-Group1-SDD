@@ -16,7 +16,6 @@ Smart Campus Event Management & Attendance Tracking System (e-Hadir), Function-O
 ## Team
 - Khishen Rao Subramaniam (AI240024)
 - Tuan Mohamad Irfan bin Tuan Mohamad Rahim (AI240052)
-- Shafiu Abdul-Alim Muhammad (AI230216)
 
 ## How we work
 1. `git pull origin main` before you start.
